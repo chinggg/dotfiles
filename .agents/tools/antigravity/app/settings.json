@@ -1,0 +1,16 @@
+{
+    "latex-workshop.formatting.latex": "latexindent",
+    "editor.formatOnSave": false,
+    "python.languageServer": "Default",
+    "editor.tabCompletion": "on",
+    "editor.quickSuggestions": {
+        "comments": "on",
+        "strings": "on"
+    },
+    "editor.mouseWheelZoom": true,
+    "diffEditor.renderSideBySide": false,
+    "editor.fontFamily": "Menlo, Monaco, 'Courier New', monospace, 'Symbols Nerd Font'",
+    "git.blame.editorDecoration.enabled": true,
+    "git.blame.statusBarItem.enabled": true,
+    "workbench.colorTheme": "Quiet Light"
+}

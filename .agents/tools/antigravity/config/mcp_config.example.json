@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "benchless-codex": {
+      "args": [
+        "run",
+        "--script",
+        "<ABSOLUTE_BENCHLESS_CHECKOUT>/research/antigravity-codex-bridge-2026-09-08/bridge.py"
+      ],
+      "command": "uv",
+      "disabled": false
+    }
+  }
+}

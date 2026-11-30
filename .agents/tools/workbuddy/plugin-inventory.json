@@ -1,0 +1,99 @@
+{
+  "marketplaces": {
+    "workbuddy-connector-plugins-official": {
+      "type": "provider",
+      "autoUpdate": false
+    },
+    "cb_teams_marketplace": {
+      "type": "zip",
+      "isBuiltIn": true,
+      "autoUpdate": true
+    },
+    "codebuddy-plugins-official": {
+      "type": "zip",
+      "isBuiltIn": true,
+      "autoUpdate": true
+    },
+    "experts": {
+      "type": "directory",
+      "autoUpdate": false
+    },
+    "workbuddy-builtin": {
+      "type": "directory",
+      "isBuiltIn": true,
+      "autoUpdate": false
+    },
+    "workbuddy-wecom-unified": {
+      "type": "zip",
+      "isBuiltIn": true,
+      "autoUpdate": true
+    }
+  },
+  "explicitEnabledPlugins": {
+    "weixinpay@workbuddy-builtin": true,
+    "tencent-docs-plugin@workbuddy-builtin": true,
+    "subscription-gate@workbuddy-builtin": true,
+    "workbuddy-sheetagent@workbuddy-builtin": true,
+    "workbuddy-pptx@workbuddy-builtin": true,
+    "workbuddy-docx@workbuddy-builtin": true,
+    "wecom-a2a-auth@workbuddy-builtin": true,
+    "agent-browser@codebuddy-plugins-official": true,
+    "wecom-unified@workbuddy-wecom-unified": false,
+    "tencent-map@workbuddy-connector-plugins-official": false,
+    "variflight-mcp@workbuddy-connector-plugins-official": false,
+    "tencent-xmind@workbuddy-builtin": true
+  },
+  "installedVersions": {
+    "agent-browser@codebuddy-plugins-official": [
+      "1.3.0"
+    ],
+    "dianping-intel@experts": [
+      "1.7.3"
+    ],
+    "finance-data@cb_teams_marketplace": [
+      "1.6.0"
+    ],
+    "meituan-living-assistant@experts": [
+      "1.0.9"
+    ],
+    "offer-e@experts": [
+      "1.0.0"
+    ],
+    "subscription-gate@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "tc-chengxin-travel-expert@experts": [
+      "1.1.3"
+    ],
+    "tencent-docs-plugin@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "tencent-map@workbuddy-connector-plugins-official": [
+      "1.0.2+wb.ee06495aee60e091"
+    ],
+    "tencent-xmind@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "variflight-mcp@workbuddy-connector-plugins-official": [
+      "1.2.2+wb.fdbf3f47dc59043e"
+    ],
+    "wecom-a2a-auth@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "wecom-unified@workbuddy-wecom-unified": [
+      "1.1.10"
+    ],
+    "weixinpay@workbuddy-builtin": [
+      "1.6.110"
+    ],
+    "workbuddy-docx@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "workbuddy-pptx@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ],
+    "workbuddy-sheetagent@workbuddy-builtin": [
+      "5.11.3-wb.43806934.gecace0f7.h4094f2d5641e"
+    ]
+  }
+}

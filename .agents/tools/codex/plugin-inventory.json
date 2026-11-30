@@ -1,0 +1,179 @@
+{
+  "user_config": [
+    {
+      "id": "documents@openai-primary-runtime",
+      "enabled": false,
+      "observed_versions": [
+        "26.1123.11515"
+      ]
+    },
+    {
+      "id": "spreadsheets@openai-primary-runtime",
+      "enabled": false,
+      "observed_versions": [
+        "26.1123.11515"
+      ]
+    },
+    {
+      "id": "presentations@openai-primary-runtime",
+      "enabled": false,
+      "observed_versions": [
+        "26.1123.11515"
+      ]
+    },
+    {
+      "id": "codex-security@openai-curated",
+      "enabled": false,
+      "observed_versions": [
+        "11c74d6b"
+      ]
+    },
+    {
+      "id": "pdf@openai-primary-runtime",
+      "enabled": false,
+      "observed_versions": [
+        "26.1123.11515"
+      ]
+    },
+    {
+      "id": "template-creator@openai-primary-runtime",
+      "enabled": false,
+      "observed_versions": [
+        "26.1123.11515"
+      ]
+    },
+    {
+      "id": "visualize@openai-bundled",
+      "enabled": true,
+      "observed_versions": [
+        "1.0.114"
+      ]
+    },
+    {
+      "id": "codex-app-tools@openai-bundled",
+      "enabled": true,
+      "observed_versions": [
+        "26.1120.50957"
+      ]
+    },
+    {
+      "id": "browser@openai-bundled",
+      "enabled": true,
+      "observed_versions": [
+        "26.1120.50957"
+      ]
+    },
+    {
+      "id": "unified-computer-use@openai-bundled",
+      "enabled": true,
+      "observed_versions": [
+        "26.1120.50957"
+      ]
+    },
+    {
+      "id": "computer-use@openai-bundled",
+      "enabled": true,
+      "observed_versions": [
+        "1.0.1002056"
+      ]
+    }
+  ],
+  "cached_catalog_entries_with_unknown_enablement": [
+    {
+      "id": "cloud-environment@openai-curated-remote",
+      "observed_versions": [
+        "0.2.6"
+      ]
+    },
+    {
+      "id": "drawio@openai-curated-remote",
+      "observed_versions": [
+        "1.0.1"
+      ]
+    },
+    {
+      "id": "figma@openai-curated-remote",
+      "observed_versions": [
+        "21.0.0"
+      ]
+    },
+    {
+      "id": "github@openai-curated-remote",
+      "observed_versions": [
+        "0.1.13-77c10e110b37"
+      ]
+    },
+    {
+      "id": "gmail@openai-curated-remote",
+      "observed_versions": [
+        "0.1.10"
+      ]
+    },
+    {
+      "id": "google-calendar@openai-curated-remote",
+      "observed_versions": [
+        "1.2.7"
+      ]
+    },
+    {
+      "id": "google-drive@openai-curated-remote",
+      "observed_versions": [
+        "0.1.28"
+      ]
+    },
+    {
+      "id": "netlify@openai-curated-remote",
+      "observed_versions": [
+        "1.9.0"
+      ]
+    },
+    {
+      "id": "openai-developers@openai-curated-remote",
+      "observed_versions": [
+        "1.3.16"
+      ]
+    },
+    {
+      "id": "openai-templates@openai-curated-remote",
+      "observed_versions": [
+        "0.1.1"
+      ]
+    },
+    {
+      "id": "pages@openai-curated-remote",
+      "observed_versions": [
+        "0.1.26"
+      ]
+    },
+    {
+      "id": "plugin-management@openai-curated-remote",
+      "observed_versions": [
+        "0.1.0"
+      ]
+    },
+    {
+      "id": "sites@openai-curated-remote",
+      "observed_versions": [
+        "1.1.7"
+      ]
+    },
+    {
+      "id": "visualize@openai-curated-remote",
+      "observed_versions": [
+        "1.0.89"
+      ]
+    },
+    {
+      "id": "work-pets@openai-curated-remote",
+      "observed_versions": [
+        "0.1.6"
+      ]
+    },
+    {
+      "id": "zotero@openai-curated-remote",
+      "observed_versions": [
+        "0.1.2"
+      ]
+    }
+  ]
+}

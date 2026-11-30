@@ -1,0 +1,21 @@
+{
+  "herdr": {
+    "events": [
+      "SessionStart"
+    ]
+  },
+  "cmux": {
+    "events": [
+      "PermissionRequest",
+      "PostCompact",
+      "PostToolUse",
+      "PreCompact",
+      "PreToolUse",
+      "SessionStart",
+      "Stop",
+      "SubagentStart",
+      "SubagentStop",
+      "UserPromptSubmit"
+    ]
+  }
+}

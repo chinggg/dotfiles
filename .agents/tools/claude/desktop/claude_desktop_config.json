@@ -1,0 +1,15 @@
+{
+  "preferences": {
+    "coworkBrowserToolsEnabled": true,
+    "coworkPreferredBrowser": "built_in",
+    "coworkScheduledTasksEnabled": true,
+    "ccdScheduledTasksEnabled": true,
+    "sidebarMode": "epitaxy",
+    "dockBounceEnabled": true,
+    "coworkWebSearchEnabled": true,
+    "epitaxyPrefs": {
+      "claude-code-preferred-editor": "zed",
+      "epitaxy-files-tree-width": 160
+    }
+  }
+}

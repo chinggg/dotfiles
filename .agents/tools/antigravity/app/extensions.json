@@ -1,0 +1,66 @@
+[
+  {
+    "id": "anthropic.claude-code",
+    "version": "2.1.126"
+  },
+  {
+    "id": "google.gemini-cli-vscode-ide-companion",
+    "version": "0.20.0"
+  },
+  {
+    "id": "james-yu.latex-workshop",
+    "version": "10.13.1"
+  },
+  {
+    "id": "llvm-vs-code-extensions.vscode-clangd",
+    "version": "0.4.0"
+  },
+  {
+    "id": "mechatroner.rainbow-csv",
+    "version": "3.24.1"
+  },
+  {
+    "id": "meta.pyrefly",
+    "version": "1.0.0"
+  },
+  {
+    "id": "ms-python.debugpy",
+    "version": "2026.6.0"
+  },
+  {
+    "id": "ms-python.python",
+    "version": "2026.4.0"
+  },
+  {
+    "id": "ms-python.vscode-python-envs",
+    "version": "1.20.1"
+  },
+  {
+    "id": "ms-toolsai.jupyter",
+    "version": "2025.9.1"
+  },
+  {
+    "id": "ms-toolsai.jupyter-keymap",
+    "version": "1.1.2"
+  },
+  {
+    "id": "ms-toolsai.jupyter-renderers",
+    "version": "1.3.0"
+  },
+  {
+    "id": "ms-toolsai.vscode-jupyter-cell-tags",
+    "version": "0.1.9"
+  },
+  {
+    "id": "ms-toolsai.vscode-jupyter-slideshow",
+    "version": "0.1.6"
+  },
+  {
+    "id": "rocq-prover.vsrocq",
+    "version": "2.4.3"
+  },
+  {
+    "id": "vscodevim.vim",
+    "version": "1.32.4"
+  }
+]

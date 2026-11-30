@@ -1,0 +1,24 @@
+{
+  "enabledPlugins": {
+    "weixinpay@workbuddy-builtin": true,
+    "tencent-docs-plugin@workbuddy-builtin": true,
+    "subscription-gate@workbuddy-builtin": true,
+    "workbuddy-sheetagent@workbuddy-builtin": true,
+    "workbuddy-pptx@workbuddy-builtin": true,
+    "workbuddy-docx@workbuddy-builtin": true,
+    "wecom-a2a-auth@workbuddy-builtin": true,
+    "agent-browser@codebuddy-plugins-official": true,
+    "wecom-unified@workbuddy-wecom-unified": false,
+    "tencent-map@workbuddy-connector-plugins-official": false,
+    "variflight-mcp@workbuddy-connector-plugins-official": false,
+    "tencent-xmind@workbuddy-builtin": true
+  },
+  "enableModelOptimization": {
+    "enabled": false
+  },
+  "skillOverrides": {
+    "academic-paper-review": "user-invocable-only",
+    "beike-assistant": "user-invocable-only",
+    "ctrip-wendao": "user-invocable-only"
+  }
+}

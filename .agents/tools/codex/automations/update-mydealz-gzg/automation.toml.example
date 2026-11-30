@@ -1,0 +1,12 @@
+# Reference only. Create a paused automation in the destination project to regenerate its target.
+version = 1
+id = "update-mydealz-gzg"
+kind = "cron"
+name = "Update mydealz GZG"
+prompt = "Update the mydealz GZG mobile page in the repository.\n\nTask requirements:\n- Work only inside `mydealz-gzg/` unless reading repository status or running git commands.\n- Start by checking `git status --short`. If there are unrelated local changes outside `mydealz-gzg/`, stop and report them instead of touching them.\n- Ensure the local `main` branch is up to date with the `ssh` remote using a safe fast-forward pull.\n- Run `npm run update` inside `mydealz-gzg/` to fetch the latest public Google Sheet, regenerate source data, remove expired published deals, and produce `data/enrichment.todo.json`.\n- If `data/enrichment.todo.json` contains deals, fully enrich them before publishing: default pet and baby categories to low-priority skipped items; for all other categories, use parallel subagents with `prompts/enrich-deals.md` to create enrichment result JSON fragments, merge them with `npm run merge-enrichment`, remove intermediate `data/enrichment.result*.json` files, and rerun `npm run update`.\n- Validate before committing: `data/deals.json` must have `source.enrichedCount` equal to the number of deals; `data/enrichment.todo.json` should have zero deals; pet/baby items should remain default skipped when present; no intermediate enrichment result files should remain.\n- Stage only `mydealz-gzg/` changes. Do not add or modify GitHub Actions/CI files.\n- If there are staged changes, commit with exactly `ci: mydealz GZG YYYY-MM-DD` using the run date, then run `git push ssh main`.\n- If there are no changes after validation, do not create an empty commit; report that no update was needed.\n- Final report should include counts for deals, enriched deals, todo deals, skipped pet/baby items, the commit hash if committed, and whether the push succeeded."
+status = "PAUSED"
+rrule = "FREQ=WEEKLY;BYDAY=MO,SA;BYHOUR=8;BYMINUTE=0;BYSECOND=0"
+model = "gpt-6.1-sol"
+reasoning_effort = "medium"
+execution_environment = "local"
+cwds = ["__MYDEALZ_REPOSITORY__"]

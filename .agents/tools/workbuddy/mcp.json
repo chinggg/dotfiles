@@ -1,0 +1,60 @@
+{
+  "mcpServers": {
+    "computer-use": {
+      "command": "${WORKBUDDY_NODE_BIN:-node}",
+      "args": [
+        "${WORKBUDDY_COMPUTER_USE_CLI}",
+        "mcp"
+      ],
+      "env": {
+        "CUA_CODEX_BIN": "${WORKBUDDY_CODEX_BIN:-codex}"
+      },
+      "disabled": true
+    },
+    "mobile-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mobilenext/mobile-mcp@latest"
+      ],
+      "env": {
+        "MOBILEMCP_DISABLE_TELEMETRY": "1"
+      },
+      "disabled": true
+    },
+    "zotero": {
+      "command": "${WORKBUDDY_ZOTERO_MCP_BIN:-zotero-mcp}",
+      "args": [],
+      "env": {
+        "ZOTERO_LOCAL": "true"
+      },
+      "disabled": true
+    },
+    "zulip": {
+      "command": "${WORKBUDDY_UVX_BIN:-uvx}",
+      "args": [
+        "--from",
+        "zulipchat-mcp==0.8.0",
+        "zulipchat-mcp",
+        "--zulip-config-file",
+        "${WORKBUDDY_ZULIP_CONFIG}",
+        "--tool-profile",
+        "read-only",
+        "--ephemeral-state"
+      ]
+    },
+    "mattermost": {
+      "command": "${WORKBUDDY_UVX_BIN:-uvx}",
+      "args": [
+        "mattermost-mcp-server"
+      ],
+      "env": {
+        "MATTERMOST_URL": "${WORKBUDDY_MATTERMOST_URL}",
+        "MATTERMOST_AUTH_MODE": "cookie",
+        "MATTERMOST_ENABLE_WRITE": "0",
+        "MATTERMOST_AUTO_LOGIN": "0",
+        "MATTERMOST_TRUST_ENV": "0"
+      }
+    }
+  }
+}

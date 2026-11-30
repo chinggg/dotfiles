@@ -1,0 +1,45 @@
+{
+  "marketplaces": {
+    "claude-plugins-official": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "openai-codex": {
+      "source": "github",
+      "repo": "openai/codex-plugin-cc"
+    },
+    "claude-code-warp": {
+      "source": "github",
+      "repo": "warpdotdev/claude-code-warp"
+    }
+  },
+  "plugins": {
+    "clangd-lsp@claude-plugins-official": {
+      "enabled": false,
+      "installs": [
+        {
+          "scope": "user",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "codex@openai-codex": {
+      "enabled": false,
+      "installs": [
+        {
+          "scope": "user",
+          "version": "1.0.4"
+        }
+      ]
+    },
+    "warp@claude-code-warp": {
+      "enabled": true,
+      "installs": [
+        {
+          "scope": "user",
+          "version": "2.4.0"
+        }
+      ]
+    }
+  }
+}

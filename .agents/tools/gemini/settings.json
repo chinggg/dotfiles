@@ -1,0 +1,13 @@
+{
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  },
+  "ide": {
+    "enabled": true
+  },
+  "ui": {
+    "theme": "Google Code"
+  }
+}

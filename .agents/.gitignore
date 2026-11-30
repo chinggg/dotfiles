@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+auth.json
+credentials.json
+oauth-token.json
+session.env
+zuliprc
+
+# symlinks created by shared/sync-skills.py
+/skills/

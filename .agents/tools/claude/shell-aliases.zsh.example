@@ -1,0 +1,2 @@
+# Original shell alias from ~/.zshrc. Reference only.
+alias cld='claude --dangerously-skip-permissions'

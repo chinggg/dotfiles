@@ -1,0 +1,6 @@
+[tools]
+fx = "latest"
+go = "latest"
+hugo-extended = "0.144.2"
+java = "21"
+python = "latest"

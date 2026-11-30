@@ -1,0 +1,4 @@
+interface:
+  display_name: "SWE-bench"
+  short_description: "Query SWE-bench instance metadata"
+  default_prompt: "Use $swebench to summarize the metadata for a SWE-bench instance before working on it."

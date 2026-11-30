@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "tools": {
+    "codex": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "${CODEX_DIR}/AGENTS.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/codex/config.toml",
+        "target": "${CODEX_DIR}/config.toml",
+        "pick": [
+          "/tui"
+        ]
+      },
+      {
+        "op": "keybindings",
+        "source": "tools/codex/keybindings.json",
+        "target": "${CODEX_DIR}/keybindings.json"
+      }
+    ],
+    "claude": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "${CLAUDE_DIR}/CLAUDE.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/claude/settings.json",
+        "target": "${CLAUDE_DIR}/settings.json",
+        "pick": [
+          "/attribution",
+          "/theme",
+          "/tui"
+        ]
+      }
+    ],
+    "gemini": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "~/.gemini/GEMINI.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/gemini/settings.json",
+        "target": "~/.gemini/settings.json",
+        "pick": [
+          "/ui"
+        ]
+      }
+    ],
+    "antigravity": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "~/.gemini/GEMINI.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/antigravity/config/config.json",
+        "target": "~/.gemini/config/config.json",
+        "pick": [
+          "/userSettings/themeMode"
+        ]
+      },
+      {
+        "op": "merge",
+        "source": "tools/antigravity/app/settings.json",
+        "target": "~/Library/Application Support/Antigravity/User/settings.json",
+        "pick": [
+          "/editor.formatOnSave",
+          "/editor.tabCompletion",
+          "/editor.quickSuggestions",
+          "/editor.mouseWheelZoom",
+          "/diffEditor.renderSideBySide",
+          "/git.blame.editorDecoration.enabled",
+          "/git.blame.statusBarItem.enabled",
+          "/workbench.colorTheme"
+        ],
+        "os": "macos"
+      },
+      {
+        "op": "merge",
+        "source": "tools/antigravity/ide/settings.json",
+        "target": "~/Library/Application Support/Antigravity IDE/User/settings.json",
+        "pick": [
+          "/editor.formatOnSave",
+          "/editor.tabCompletion",
+          "/editor.quickSuggestions",
+          "/editor.mouseWheelZoom",
+          "/diffEditor.renderSideBySide",
+          "/git.blame.editorDecoration.enabled",
+          "/git.blame.statusBarItem.enabled",
+          "/workbench.colorTheme"
+        ],
+        "os": "macos"
+      }
+    ],
+    "codebuddy": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "~/.codebuddy/CODEBUDDY.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/codebuddy/settings.json",
+        "target": "~/.codebuddy/settings.json",
+        "pick": [
+          "/theme"
+        ]
+      }
+    ],
+    "workbuddy": [
+      {
+        "op": "profile",
+        "source": "AGENTS.md",
+        "target": "${WORKBUDDY_ACCOUNT_DIR}/USER.md"
+      },
+      {
+        "op": "merge",
+        "source": "tools/workbuddy/app/app-config.json",
+        "target": "~/.workbuddy/app/app-config.json",
+        "pick": [
+          "/locale"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "manifest": "shared/skills.json",
+    "command": "python3 shared/sync-skills.py",
+    "note": "Edit the manifest's targets/to lists to choose agents; run with --dry-run first."
+  },
+  "optional": [
+    {
+      "id": "models-and-product-preferences",
+      "tools": [
+        "codex",
+        "claude",
+        "gemini",
+        "antigravity",
+        "codebuddy",
+        "workbuddy"
+      ],
+      "sources": [
+        "tools/codex/config.toml",
+        "tools/claude/settings.json",
+        "tools/claude/desktop",
+        "tools/gemini/settings.json",
+        "tools/antigravity/cli/settings.json",
+        "tools/antigravity/app/settings.json",
+        "tools/antigravity/ide/settings.json",
+        "tools/codebuddy/settings.json",
+        "tools/workbuddy/settings.json",
+        "tools/workbuddy/app/app-config.json"
+      ],
+      "requires": [
+        "Compatible installed client and account capabilities"
+      ],
+      "restore": "Use the tool's native settings or merge only supported entries that the user wants. Keep auth, plugins, status lines and hooks separate. Discard retired Codex features.js_repl."
+    },
+    {
+      "id": "plugins-and-extensions",
+      "tools": [
+        "codex",
+        "claude",
+        "antigravity",
+        "codebuddy",
+        "workbuddy"
+      ],
+      "sources": [
+        "tools/codex/plugin-inventory.json",
+        "tools/claude/plugin-inventory.json",
+        "tools/antigravity/app/extensions.json",
+        "tools/antigravity/ide/extensions.json",
+        "tools/codebuddy/plugin-inventory.json",
+        "tools/workbuddy/plugin-inventory.json"
+      ],
+      "requires": [
+        "Native marketplace or extension manager",
+        "Account access if required"
+      ],
+      "restore": "Install selected entries through the native manager. Respect enabled/disabled states and use recorded versions as reference. Restore connectors through native authorization."
+    },
+    {
+      "id": "openai-developer-docs",
+      "tools": [
+        "codex"
+      ],
+      "sources": [
+        "tools/codex/config.toml"
+      ],
+      "requires": [
+        "Network access to OpenAI Developer Docs"
+      ],
+      "restore": "Merge only /mcp_servers/openaiDeveloperDocs into ${CODEX_DIR}/config.toml, or add it natively if missing."
+    },
+    {
+      "id": "zotero",
+      "tools": [
+        "codex",
+        "workbuddy"
+      ],
+      "sources": [
+        "tools/codex/config.toml",
+        "tools/workbuddy/mcp.json"
+      ],
+      "requires": [
+        "Zotero Desktop with local API authorized",
+        "zotero-mcp from zotero-mcp-server on the client PATH or an absolute command path"
+      ],
+      "restore": "Use the Codex zotero entry or the WorkBuddy example. Preserve WorkBuddy's disabled state unless explicitly enabled."
+    },
+    {
+      "id": "workbuddy-other-mcp",
+      "tools": [
+        "workbuddy"
+      ],
+      "sources": [
+        "tools/workbuddy/mcp.json",
+        "tools/workbuddy/.codebuddy/settings.local.json"
+      ],
+      "requires": [
+        "uvx and authorized configuration for Zulip/Mattermost",
+        "Node and an installed Computer Use MCP client for Computer Use",
+        "Node/npm and any device setup for mobile-mcp"
+      ],
+      "restore": "Select only requested servers and materialize paths and service URLs before merging into ~/.workbuddy/mcp.json. Keep the original disabled states and messaging read-only flags."
+    },
+    {
+      "id": "benchless-bridge",
+      "tools": [
+        "antigravity"
+      ],
+      "sources": [
+        "tools/antigravity/config/mcp_config.example.json",
+        "tools/gemini/GEMINI.original.md"
+      ],
+      "requires": [
+        "Authorized Benchless checkout containing the bridge.py entrypoint",
+        "uv and usable Codex CLI"
+      ],
+      "restore": "Replace the checkout placeholder with the verified path and merge the server into ~/.gemini/config/mcp_config.json. Put bridge instructions in the project."
+    },
+    {
+      "id": "terminal-and-status-lines",
+      "tools": [
+        "codex",
+        "claude",
+        "antigravity"
+      ],
+      "sources": [
+        "shared/herdr/config.toml",
+        "tools/codex/terminal-integrations.json",
+        "tools/codex/hooks.json",
+        "tools/codex/herdr-agent-state.sh",
+        "tools/claude/hooks/herdr-agent-state.sh",
+        "tools/claude/settings.json",
+        "tools/claude/statusline-command.sh",
+        "tools/antigravity/config/hooks.json",
+        "tools/antigravity/config/hooks",
+        "tools/antigravity/cli/settings.json",
+        "tools/antigravity/cli/statusline.sh"
+      ],
+      "requires": [
+        "Herdr or cmux for their own hooks",
+        "Python 3 for Herdr hook scripts",
+        "bash, jq, git and sed for the included status lines"
+      ],
+      "restore": "Follow each tool README and prefer integration-generated hooks. Verify the executable and script paths before registering hooks or a status line."
+    },
+    {
+      "id": "subagents",
+      "tools": [
+        "codex",
+        "gemini"
+      ],
+      "sources": [
+        "tools/codex/agents/agy-worker.toml",
+        "tools/gemini/agents/flag-ct-analyzer.md"
+      ],
+      "requires": [
+        "Usable agy CLI for agy-worker",
+        "CTGrep project files for flag-ct-analyzer"
+      ],
+      "restore": "Install only if needed. Use the native agents directory and check the selected agent's own project and tool references."
+    },
+    {
+      "id": "reference-only",
+      "tools": [
+        "codex",
+        "claude",
+        "gemini",
+        "workbuddy"
+      ],
+      "sources": [
+        "tools/codex/automations/update-mydealz-gzg/automation.toml.example",
+        "tools/claude/shell-aliases.zsh.example",
+        "tools/claude/CLAUDE.md",
+        "tools/gemini/GEMINI.original.md",
+        "tools/workbuddy/USER.md"
+      ],
+      "requires": [],
+      "restore": "Historical references. The baseline profile comes from AGENTS.md. Review old automations and aliases individually if the user asks to recreate them."
+    }
+  ]
+}

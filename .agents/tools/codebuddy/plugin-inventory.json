@@ -1,0 +1,79 @@
+{
+  "marketplaces": {
+    "cb_teams_marketplace": {
+      "type": "zip",
+      "isBuiltIn": true,
+      "autoUpdate": true
+    },
+    "codebuddy-plugins-official": {
+      "type": "zip",
+      "isBuiltIn": true,
+      "autoUpdate": true
+    }
+  },
+  "explicitEnabledPlugins": {
+    "pptx@codebuddy-plugins-official": true,
+    "pdf@codebuddy-plugins-official": true,
+    "docx@codebuddy-plugins-official": true,
+    "xlsx@codebuddy-plugins-official": true,
+    "agent-browser@codebuddy-plugins-official": true,
+    "playwright-cli@codebuddy-plugins-official": true,
+    "find-skills@codebuddy-plugins-official": true,
+    "skills-sec-audit@codebuddy-plugins-official": true,
+    "ardot@workbuddy-builtin": true,
+    "weixinpay@workbuddy-builtin": true,
+    "tencent-docs-plugin@workbuddy-builtin": true,
+    "workbuddy-sheetagent@workbuddy-builtin": true,
+    "workbuddy-pptx@workbuddy-builtin": true,
+    "workbuddy-docx@workbuddy-builtin": true,
+    "subscription-gate@workbuddy-builtin": true,
+    "wecom-a2a-auth@workbuddy-builtin": true
+  },
+  "installedVersions": {
+    "agent-browser@codebuddy-plugins-official": [
+      "1.3.0"
+    ],
+    "ardot@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "docx@codebuddy-plugins-official": [],
+    "find-skills@codebuddy-plugins-official": [
+      "1.0.0"
+    ],
+    "pdf@codebuddy-plugins-official": [
+      "1.0.0"
+    ],
+    "playwright-cli@codebuddy-plugins-official": [
+      "0.1.0"
+    ],
+    "pptx@codebuddy-plugins-official": [],
+    "skills-sec-audit@codebuddy-plugins-official": [
+      "1.0.0"
+    ],
+    "subscription-gate@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "tencent-docs-plugin@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "wecom-a2a-auth@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "wecom-unified@workbuddy-wecom-unified": [
+      "1.1.8"
+    ],
+    "weixinpay@workbuddy-builtin": [
+      "1.6.110"
+    ],
+    "workbuddy-docx@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "workbuddy-pptx@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "workbuddy-sheetagent@workbuddy-builtin": [
+      "5.9.3-wb.42398134.gd4692421.h1dfe572c384a"
+    ],
+    "xlsx@codebuddy-plugins-official": []
+  }
+}

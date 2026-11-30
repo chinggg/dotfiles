@@ -1,0 +1,36 @@
+{
+  "targets": {
+    "claude": "${CLAUDE_CONFIG_DIR:-~/.claude}/skills",
+    "agents": "~/.agents/skills",
+    "workbuddy": "~/.workbuddy/skills"
+  },
+  "skills": {
+    "godbolt": {
+      "src": "skills/godbolt",
+      "to": ["claude", "agents"]
+    },
+    "swebench": {
+      "src": "skills/swebench",
+      "to": ["claude", "agents"]
+    },
+    "academic-paper-review": {
+      "src": "skills/academic-paper-review",
+      "to": ["claude", "agents", "workbuddy"],
+      "manual": true
+    },
+    "excalidraw": {
+      "src": "https://github.com/Agents365-ai/365-skills",
+      "path": "plugins/excalidraw/skills/excalidraw-skill",
+      "rev": "0a1679d1c9188656b104eddea9ae8d677920f13c",
+      "to": ["claude", "agents"],
+      "manual": true
+    },
+    "ara-compiler": {
+      "src": "https://github.com/ARA-Labs/Agent-Native-Research-Artifact",
+      "path": "skills/compiler",
+      "rev": "e52a925e9d03b4ada3008653e72f99b04116fca2",
+      "to": ["claude", "agents"],
+      "manual": true
+    }
+  }
+}
